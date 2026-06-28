@@ -21,7 +21,7 @@ A comprehensive, production-ready research server for the [Model Context Protoco
 Install directly using `uv`:
 
 ```bash
-uv tool install git+https://github.com/sydasif/web-search-mcp.git
+uv tool install git+https://github.com/anjijava16/mcp_web_search.git
 ```
 
 ### Configuration
@@ -56,8 +56,8 @@ Add the server to your MCP client configuration (e.g., `claude_desktop_config.js
 1. **Clone the repository**
 
    ```bash
-   git clone https://github.com/sydasif/web-search-mcp.git
-   cd web-search-mcp
+   git clone https://github.com/anjijava16/mcp_web_search.git
+   cd mcp_web_search
    ```
 
 2. **Sync dependencies**
@@ -83,6 +83,11 @@ Add the server to your MCP client configuration (e.g., `claude_desktop_config.js
 
 </details>
 
-## 📄 License
+## � Author
+
+- **GitHub**: [@anjijava16](https://github.com/anjijava16)
+- **Repository**: [anjijava16/mcp_web_search](https://github.com/anjijava16/mcp_web_search)
+
+## �📄 License
 
 This project is licensed under the [MIT License](https://opensource.org/licenses/MIT).

@@ -1,4 +1,6 @@
+import asyncio
 import logging
+import os
 from typing import Literal
 
 from fastmcp import FastMCP
@@ -207,8 +209,20 @@ def get_location(query: str, limit: int = 5) -> dict:
     return _geocode_location(query, limit=limit)
 
 
+async def run_server():
+    logger.info("🚀 Starting web search MCP Server...")
+
+    await mcp.run_async(
+        transport="sse",
+        host="localhost",
+        port=int(os.getenv("PORT", "7047"))
+    )
+
+
 def main():
-    mcp.run(transport="stdio")
+    print("Starting Web Search MCP Server on http://localhost:7047")
+    asyncio.run(run_server())
+    print("Web Search MCP Server stopped.")
 
 
 if __name__ == "__main__":
